@@ -21,8 +21,8 @@ Gets all registered users.
 #### Responses
 
 | HTTP Code | Description | Schema
-| --------- | ----------- | ------
-| 200       | OK          | string
+| --------- | ----------- | -----------
+| 200       | OK          | Array\<User\>
 | 401       | Forbidden   | No Content
 
 #### Produces
@@ -33,7 +33,8 @@ Gets all registered users.
 
 ### User
 
-| Name    | Description | Schema
-| ------- | ----------- | ------
-| service |             | string
-| channel |             | string
+| Name     | Description | Schema
+| -------  | ----------- | ------
+| username |             | string
+| service  |             | string
+| channel  |             | string
