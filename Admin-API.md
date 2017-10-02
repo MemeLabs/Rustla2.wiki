@@ -1,5 +1,15 @@
 This page describes API endpoints that require admin permissions to access.
 
+### Resources
+
+#### Streams
+
+Operations regarding streams.
+
+#### Users
+
+Operations regarding users.
+
 ```
 GET /users
 ```
@@ -18,3 +28,12 @@ Gets all registered users.
 ##### Produces
 
   - `application/json`
+
+### Definitions
+
+#### User
+
+| Name    | Description | Schema
+| ------- | ----------- | ------
+| service |             | string
+| channel |             | string
