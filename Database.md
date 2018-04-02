@@ -15,7 +15,7 @@ CREATE TABLE IF NOT EXISTS `users` (
   -- The streaming service to use for this user's stream
   `service` VARCHAR(255) NOT NULL,
 
-  - This user's channel name within the above service
+  -- This user's channel name within the above service
   `channel` VARCHAR(255) NOT NULL,
 
   -- The last IP address that this user logged in from.
