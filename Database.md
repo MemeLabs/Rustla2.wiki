@@ -45,3 +45,24 @@ CREATE TABLE IF NOT EXISTS `users` (
   UNIQUE (`id`)
 );
 ```
+
+## Streams
+
+Contains the streams which will be displayed on the front page. That is, any
+stream which has at least one viewer.
+
+```sql
+CREATE TABLE IF NOT EXISTS `streams` (
+  `id` INTEGER PRIMARY KEY,
+  `channel` VARCHAR(255) NOT NULL,
+  `service` VARCHAR(255) NOT NULL,
+  `overrustle_id` VARCHAR(255) REFERENCES `users` (`id`) ON DELETE SET NULL ON UPDATE CASCADE,
+  `thumbnail` VARCHAR(255),
+  `live` TINYINT(1) DEFAULT 0,
+  `viewers` INTEGER DEFAULT 0,
+  `created_at` DATETIME NOT NULL,
+  `updated_at` DATETIME NOT NULL,
+  UNIQUE (`id`),
+  UNIQUE (`channel`, `service`)
+);
+```
