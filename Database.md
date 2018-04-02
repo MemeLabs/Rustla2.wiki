@@ -2,7 +2,7 @@ This page describes the database schema used by the Rustla2 backend.
 
 ## Users
 
-Contains registered users.
+The "users" table contains all of the registered users.
 
 ```sql
 CREATE TABLE IF NOT EXISTS `users` (
