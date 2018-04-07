@@ -6,11 +6,17 @@ The "users" table contains all of the registered users.
 
 ```sql
 CREATE TABLE IF NOT EXISTS `users` (
+  -- User ID
+  `id` CHAR(36) NOT NULL,
+
   -- Twitch ID
-  `id` VARCHAR(255) NOT NULL UNIQUE PRIMARY KEY,
+  `twitch_id` UNSIGNED BIGINT NOT NULL,
+
+  -- The display name used in chat
+  `name` VARCHAR(32) NOT NULL,
 
   -- Used for the user's canonical stream URL: <overrustle.com/username>
-  `username` VARCHAR(255) NOT NULL UNIQUE,
+  `stream_path` VARCHAR(255) NOT NULL,
 
   -- The streaming service to use for this user's stream
   `service` VARCHAR(255) NOT NULL,
@@ -42,7 +48,10 @@ CREATE TABLE IF NOT EXISTS `users` (
   -- 1 if the user is an admin, otherwise 0
   `is_admin` TINYINT(1) DEFAULT 0,
 
-  UNIQUE (`id`)
+  UNIQUE (`id`),
+  UNIQUE (`twitch_id`),
+  UNIQUE (`stream_path`),
+  UNIQUE (`name`)
 );
 ```
 
@@ -53,15 +62,33 @@ stream which has at least one viewer.
 
 ```sql
 CREATE TABLE IF NOT EXISTS `streams` (
+  -- Stream ID
   `id` INTEGER PRIMARY KEY,
-  `channel` VARCHAR(255) NOT NULL,
+
+  -- The streaming service to use for this user's stream
   `service` VARCHAR(255) NOT NULL,
-  `overrustle_id` VARCHAR(255) REFERENCES `users` (`id`) ON DELETE SET NULL ON UPDATE CASCADE,
+
+  -- This user's channel name within the above service
+  `channel` VARCHAR(255) NOT NULL,
+
+  -- Used for the user's canonical stream URL: <overrustle.com/username>
+  `path` VARCHAR(255) REFERENCES `users` (`stream_path`) ON DELETE SET NULL ON UPDATE CASCADE,
+
+  -- Thumbnail image URL
   `thumbnail` VARCHAR(255),
+
+  -- 1 if reported online by the streaming service
   `live` TINYINT(1) DEFAULT 0,
+
+  -- Number of viewers reported by the streaming service
   `viewers` INTEGER DEFAULT 0,
+
+  -- When this stream was first accessed
   `created_at` DATETIME NOT NULL,
+
+  -- The last time this stream was updated
   `updated_at` DATETIME NOT NULL,
+
   UNIQUE (`id`),
   UNIQUE (`channel`, `service`)
 );
