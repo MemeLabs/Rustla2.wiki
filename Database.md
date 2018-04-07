@@ -65,7 +65,7 @@ CREATE TABLE IF NOT EXISTS `streams` (
   -- Stream ID
   `id` INTEGER PRIMARY KEY,
 
-  -- The streaming service to use for this user's stream
+  -- The streaming service to use for this stream
   `service` VARCHAR(255) NOT NULL,
 
   -- This user's channel name within the above service
@@ -74,7 +74,7 @@ CREATE TABLE IF NOT EXISTS `streams` (
   -- Used for the user's canonical stream URL: <overrustle.com/username>
   `path` VARCHAR(255) REFERENCES `users` (`stream_path`) ON DELETE SET NULL ON UPDATE CASCADE,
 
-  -- Thumbnail image URL
+  -- Thumbnail image URL provided by the streaming service
   `thumbnail` VARCHAR(255),
 
   -- 1 if reported online by the streaming service
