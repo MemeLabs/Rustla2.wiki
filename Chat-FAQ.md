@@ -10,8 +10,8 @@ Basic rules are listed here.
 
 As issues are discovered, they will be included below.
 
-* ~~Ability to send repeated messages (includes combo-ing your own emotes)~~
 * __Save settings to profile__ setting currently functions in unexpected ways, we recommend you don't enable it for now.
+* ~~Ability to send repeated messages (includes combo-ing your own emotes)~~
 
 ---
 
