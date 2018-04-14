@@ -1,0 +1,18 @@
+## Chat FAQ
+
+Basic rules are listed here.
+
+* No spamming
+* No malicious impersonation of other chatters from other communities
+* No lolicon or content depicting minors in a sexual manner.
+
+---
+
+As issues are discovered, they will be included below.
+
+* Ability to send repeated messages (includes combo-ing your own emotes)
+* __Save settings to profile__ setting currently functions in unexpected ways, we recommend you don't enable it for now.
+
+---
+
+Admin discretion will be used and abused as necessary. 
