@@ -1,4 +1,4 @@
-This page describes API endpoints that require admin permissions to access.
+This page describes API endpoints that require admin permissions to access. This would be used by the admin web interface, which is being worked on over at <https://github.com/MemeLabs/Rustla2/tree/admin>.
 
 ## Resources
 
