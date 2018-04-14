@@ -15,4 +15,13 @@ As issues are discovered, they will be included below.
 
 ---
 
+#### People to report issues to (these users may moderate you at this time)
+
+* Dashh
+* dbc
+* ILiedAboutCake (Account name = Destiny for now)
+* RightToBearArmsLOL
+* Slugalisk
+* Tensei
+
 Admin discretion will be used and abused as necessary. 
