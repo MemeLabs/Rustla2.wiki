@@ -15,7 +15,7 @@ CREATE TABLE IF NOT EXISTS `users` (
   -- The display name used in chat
   `name` VARCHAR(32) NOT NULL,
 
-  -- Used for the user's canonical stream URL: <overrustle.com/username>
+  -- Used for the user's canonical stream URL: <overrustle.com/stream_path>
   `stream_path` VARCHAR(255) NOT NULL,
 
   -- The streaming service to use for this user's stream
