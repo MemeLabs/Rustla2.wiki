@@ -29,6 +29,7 @@ As issues are discovered, they will be included below.
 
 * Dashh
 * Slugalisk
+* vaindil (good first contact)
 
 #### Staff / People to report technical issues to / Rules feedback
 
