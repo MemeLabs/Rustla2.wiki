@@ -35,7 +35,7 @@ As issues are discovered, they will be included below.
 
 * Dashh (chat backend related things)
 * dbc
-* ILiedAboutCake
+* ILiedAboutCake (support discord/misc things)
 * RightToBearArmsLOL
 * Slugalisk (general site/profile issues)
 * Tensei
