@@ -19,7 +19,7 @@ As issues are discovered, they will be included below.
 
 * Dashh
 * dbc
-* ILiedAboutCake (Account name = Destiny for now)
+* ILiedAboutCake
 * RightToBearArmsLOL
 * Slugalisk
 * Tensei
