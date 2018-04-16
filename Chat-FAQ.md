@@ -10,10 +10,12 @@ Basic rules are listed here.
 
 ---
 
+* Chat embed is at https://chat.strims.gg/
+
 As issues are discovered, they will be included below.
 
 * __Save settings to profile__ setting currently functions in unexpected ways, we recommend you don't enable it for now.
-* In order to read PMs you receive, you have to enable the "In-line messages" option. Additionally, PMs are not stored anymore, so once you reload chat, they are gone.
+* In order to read PMs you receive, you have to enable the __In-line messages__ option. Additionally, PMs are not stored anymore, so once you reload chat, they are gone.
 
 ---
 ---
