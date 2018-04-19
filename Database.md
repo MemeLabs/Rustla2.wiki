@@ -15,7 +15,7 @@ CREATE TABLE IF NOT EXISTS `users` (
   -- The display name used in chat
   `name` VARCHAR(32) NOT NULL,
 
-  -- Used for the user's canonical stream URL: <overrustle.com/stream_path>
+  -- Used for the user's canonical stream URL: <strims.gg/stream_path>
   `stream_path` VARCHAR(255) NOT NULL,
 
   -- The streaming service to use for this user's stream
@@ -71,7 +71,7 @@ CREATE TABLE IF NOT EXISTS `streams` (
   -- This user's channel name within the above service
   `channel` VARCHAR(255) NOT NULL,
 
-  -- Used for the user's canonical stream URL: <overrustle.com/username>
+  -- Used for the user's canonical stream URL: <strims.gg/username>
   `path` VARCHAR(255) REFERENCES `users` (`stream_path`) ON DELETE SET NULL ON UPDATE CASCADE,
 
   -- Thumbnail image URL provided by the streaming service
