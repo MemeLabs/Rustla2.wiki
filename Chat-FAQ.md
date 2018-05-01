@@ -2,8 +2,10 @@
 ## Basic chat rules
 
 * No spamming, in particular `NSFW/NSFL` content.
+* Do not spoil other people's experience (e.g. by posting spoilers of a current movie). If in doubt tag links as `spoiler`.
 * No malicious impersonation of other people (e.g. by registering their username).
 * No lolicon or content depicting minors in a sexual manner. Any mainstream anime is probably fine.
+* No "revenge-porn".
 * No racism or similar discriminatory content.
 * No overly long / heated discussions that take up most of the chat. This will only be enforced rarely.
 * Tag content appropriately as `NSFW` or `NSFL`. Gore or content most would find "disgusting" is `NSFL`.
