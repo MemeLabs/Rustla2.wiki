@@ -1,16 +1,22 @@
 
-## Basic chat rules
+## Chat rules
 
-* No spamming, in particular `NSFW/NSFL` content.
-* Do not spoil other people's experience (e.g. by posting spoilers of a current movie). If in doubt tag links as `spoiler`.
-* No malicious impersonation of other people (e.g. by registering their username).
-* No lolicon or content depicting minors in a sexual manner. Any mainstream anime is probably fine.
-* No "revenge-porn".
-* No racism or similar discriminatory content.
-* No overly long / heated discussions that take up most of the chat. This will only be enforced rarely.
-* Tag content appropriately as `NSFW` or `NSFL`. Gore or content most would find "disgusting" is `NSFL`.
+* Be civil. Do not cause a nuisance in the community, e.g. by spoiling other's experience<sup>1</sup>, or having overly long / heated discussions.
+* Do not post content including: racism/discrimination, "revenge-porn", lolicon (any mainstream anime is probably fine).
+* Do tag content appropriately as `NSFW` or `NSFL`. Gore or content most would find "disgusting" is `NSFL`.
 
-###### Breaking any of these rules will cause you to be notified by mods and/or muted for a short period of time. Repeated or deliberate violations will result in longer mutes/bans.
+#### Extended "common sense" rules
+
+* No spamming, in particular `NSFW`/`NSFL` content and Bot commands.
+* No malicious impersonation, e.g. by registering someone else's username and acting like them.
+* No baiting others into breaking rules.
+* No advertisement without approval.
+* If you want to run a bot in chat, ask staff first.
+
+---
+1: E.g. by posting spoilers of a current movie. If in doubt tag links as `spoiler`. **If multiple streams with the same content are being streamed, the one with most viewers takes precedence**.
+
+###### Breaking rules will cause you to be notified by mods and/or muted/banned. Repeated or deliberate violations will result in longer mutes/bans.
 
 ---
 
@@ -37,37 +43,30 @@ As issues are discovered, they will be included below.
 
 ---
 
-## Staff
+## People
 
-**The following list is subject to change at any time.**
-
-#### Chat moderators
+#### Chat moderation and appeals
 
 * Bot
 * RightToBearArmsLOL
-
-#### Moderation appeals
-
 * Dashh
-* RightToBearArmsLOL
 * Slugalisk
-* vaindil (good first contact)
+* Tensei
+* dbc
 
 #### Partners
 
 * ILiedAboutCake (Support discord server)
 * Overpowered (AngelThump.com streaming service)
 
-#### Staff / People to report technical issues to
+#### Staff (report technical issues to us)
 
 * blushies (website/chat frontend)
-* Dashh (chat backend)
+* Dashh (chat)
 * dbc (hosting)
 * SgtMaximum (website frontend)
 * Slugalisk (any website/profile)
 * Tensei (hosting)
 
-Everyone is reachable on the Discord server listed on the bottom of the website.
-
-Admin discretion will be used and abused as necessary.
+###### Everyone is reachable on the Discord server listed on the bottom of the website. Staff discretion will be used and abused as necessary.
 
