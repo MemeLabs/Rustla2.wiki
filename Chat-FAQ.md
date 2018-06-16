@@ -40,6 +40,7 @@ As issues are discovered, they will be included below.
 
 * __Save settings to profile__ setting currently functions in unexpected ways, we recommend you don't enable it for now.
 * In order to read PMs you receive, you have to enable the __In-line messages__ option. Additionally, PMs are not stored anymore, so once you reload chat, they are gone.
+* If you are trying to log in to destinygg chat through strims.gg the chat window will be blank; we cannot fix this. Please log in through https://www.destiny.gg/login and then reload. Related issue: https://github.com/MemeLabs/Rustla2/issues/71
 
 ---
 
