@@ -57,7 +57,7 @@ As issues are discovered, they will be included below.
 
 #### Partners
 
-* ILiedAboutCake (Support discord server)
+* ILiedAboutCake
 * Overpowered (AngelThump.com streaming service)
 
 #### Staff (report technical issues to us)
