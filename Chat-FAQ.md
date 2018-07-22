@@ -2,7 +2,7 @@
 ## Chat rules
 
 * Be civil. Do not cause a nuisance in the community, e.g. by spoiling other's experience<sup>1</sup>, or having overly long / heated discussions.
-* Do not post content including: racism/discrimination, "revenge-porn", lolicon (any mainstream anime is probably fine).
+* Do not post content including: racism/discrimination, "revenge-porn", lolicon (any mainstream anime is probably fine), "screamers".
 * Do tag content as `NSFW`, `NSFL`, `spoiler`, or `LOUD` if applicable. Gore or otherwise "disgusting" content is `NSFL`. 
 
 #### Extended "common sense" rules
