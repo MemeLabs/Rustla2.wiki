@@ -3,7 +3,7 @@
 
 * Be civil. Do not cause a nuisance in the community, e.g. by spoiling other's experience<sup>1</sup>, or having overly long / heated discussions.
 * Do not post content including: racism/discrimination, "revenge-porn", lolicon (any mainstream anime is probably fine).
-* Do tag content appropriately as `NSFW` or `NSFL`. Gore or content most would find "disgusting" is `NSFL`.
+* Do tag content as `NSFW`, `NSFL`, `spoiler`, or `LOUD` if applicable. Gore or otherwise "disgusting" content is `NSFL`. 
 
 #### Extended "common sense" rules
 
@@ -14,7 +14,7 @@
 * If you want to run a bot in chat, ask staff first.
 
 ---
-1: E.g. by posting spoilers of a current movie. If in doubt tag links as `spoiler`. **If multiple streams with the same content are being streamed, the one with most viewers takes precedence**.
+1: E.g. by posting spoilers of a current movie. Same goes for "pretending" to spoil or "making a right guess". **If multiple streams with the same content are being streamed, the one with most viewers takes precedence**.
 
 ###### Breaking rules will cause you to be notified by mods and/or muted/banned. Repeated or deliberate violations will result in longer mutes/bans.
 
@@ -28,7 +28,7 @@ A: There are no public logs of this chat. For moderation purposes there are some
 
 Q: Where are my sub-icons / colored names / `$paid_bonus_meme`?
 
-A: We might add some of that in the future. For now we focus on building a stable website with all of the basic functionality. Flairs etc. might get re-added some time later.
+A: We might add some of that in the future. For now we focus on building a stable website with all of the basic functionality.
 
 Q: My profile doesn't work as I expect it! Also how can I change my username?
 
@@ -39,7 +39,7 @@ A: You may message any mod/staff listed below for help.
 As issues are discovered, they will be included below.
 
 * __Save settings to profile__ setting currently functions in unexpected ways, we recommend you don't enable it for now.
-* In order to read PMs you receive, you have to enable the __In-line messages__ option. Additionally, PMs are not stored anymore, so once you reload chat, they are gone.
+* In order to read PMs you receive, you have to enable the __In-line messages__ option. Additionally, PMs are not stored anymore, so once you reload chat, they are gone forever.
 * If you are trying to log in to destinygg chat through strims.gg the chat window will be blank; we cannot fix this. Please log in through https://www.destiny.gg/login and then reload. Related issue: https://github.com/MemeLabs/Rustla2/issues/71
 
 ---
@@ -54,11 +54,6 @@ As issues are discovered, they will be included below.
 * Slugalisk
 * Tensei
 * dbc
-
-#### Partners
-
-* ILiedAboutCake
-* Overpowered (AngelThump.com streaming service)
 
 #### Staff (report technical issues to us)
 
