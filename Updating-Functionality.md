@@ -1,0 +1,22 @@
+## Updating Functionality
+
+A list of things to remember when updating some functionalities.
+
+### Emotes
+
+- in [chat-gui](https://github.com/MemeLabs/chat-gui/)
+  1. make sure height is (max.) 32 pixel, and preferably width, too.
+  2. add emote in fitting place [here](https://github.com/MemeLabs/chat-gui/tree/master/assets/emotes/)
+  3. animated emotes only: should be in sprite-format (not gif), and fitting css animations have to be added e.g. [here](https://github.com/MemeLabs/chat-gui/blob/master/assets/chat/css/bbdgg.scss).
+
+- in [Rustla2](https://github.com/MemeLabs/Rustla2/api)
+  1. add emote name to `.env(.example)` variable `EMOTES` (used for username-emote similarity check)
+
+### Streaming/Video Services
+
+  - find out how to embed the stream with autoplay enabled.
+  - follow by example: https://github.com/MemeLabs/Rustla2/pull/82/files
+  - come up with a regex to extract relevant ids/names for this service:
+    1. add it to modbot [here](https://github.com/MemeLabs/modbot/blob/1a1e72a5ed462513a41fd9c44ed0ec44d14491e7/commands.go#L356)
+    2. (add it to the frontend [TODO](https://github.com/MemeLabs/Rustla2/issues/67))
+  - for custom players: check if [CSP](https://github.com/MemeLabs/Rustla2/blob/master/config/nginx.txt) has to be adjusted  
