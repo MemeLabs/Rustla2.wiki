@@ -1,5 +1,3 @@
-## Updating Functionality
-
 A list of things to remember when updating some functionalities.
 
 ### Emotes
