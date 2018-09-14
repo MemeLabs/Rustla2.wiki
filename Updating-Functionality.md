@@ -20,3 +20,22 @@ A list of things to remember when updating some functionalities.
     1. add it to modbot [here](https://github.com/MemeLabs/modbot/blob/1a1e72a5ed462513a41fd9c44ed0ec44d14491e7/commands.go#L356)
     2. (add it to the frontend [TODO](https://github.com/MemeLabs/Rustla2/issues/67))
   - for custom players: check if [CSP](https://github.com/MemeLabs/Rustla2/blob/master/config/nginx.txt) has to be adjusted  
+  - Update the List below.
+
+---
+
+## Service Matrix
+
+| Service | Autoplay | Chat | Easy Embed |
+| --- | --- | --- | --- |
+| AngelThump | ✅ | N/A | ``bot-only`` |
+| Facebook | ? | ❌ | ❌ |
+| m3u8 (custom) | ❌ | N/A | ❌ |
+| Chaturbate | ? | ❌ | ❌ |
+| Smashcast | ? | ❌ | ❌ |
+| Twitch | ✅ | ✅ | ``bot-only`` |
+| Twitch (VOD) | ✅ | ✅ | ``bot-only`` |
+| Ustream | ✅ | N/A | ❌ |
+| Vaughn | ✅ | ✅ | ❌ |
+| YouTube | ✅ | [fixme](https://github.com/MemeLabs/Rustla2/issues/90) | ``bot-only`` |
+| YouTube (playlist) | ✅ | N/A | ❌ |
