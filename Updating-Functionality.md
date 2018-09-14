@@ -26,16 +26,16 @@ A list of things to remember when updating some functionalities.
 
 ## Service Matrix
 
-| Service | Autoplay | Chat | Easy Embed |
+| Service | Autoplay | Chat | Embeding |
 | --- | --- | --- | --- |
-| AngelThump | ✅ | N/A | ``bot-only`` |
+| AngelThump | ✅ | -- | ``bot-only`` |
 | Facebook | ? | ❌ | ❌ |
-| m3u8 (custom) | ❌ | N/A | ❌ |
+| m3u8 (custom) | ❌ | -- | ❌ |
 | Chaturbate | ? | ❌ | ❌ |
 | Smashcast | ✅ | ❌ | ❌ |
 | Twitch | ✅ | ✅ | ``bot-only`` |
-| Twitch (VOD) | ✅ | ✅ | ``bot-only`` |
-| Ustream | ✅ | N/A | ❌ |
+| Twitch (VOD) | ✅ | [fixme](https://github.com/MemeLabs/Rustla2/issues/93) | ``bot-only`` |
+| Ustream | ✅ | -- | ❌ |
 | Vaughn | ✅ | ✅ | ❌ |
 | YouTube | ✅ | [fixme](https://github.com/MemeLabs/Rustla2/issues/90) | ``bot-only`` |
-| YouTube (playlist) | ✅ | N/A | ❌ |
+| YouTube (playlist) | ✅ | -- | ❌ |
