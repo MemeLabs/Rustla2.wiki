@@ -32,7 +32,7 @@ A list of things to remember when updating some functionalities.
 | Facebook | ? | ❌ | ❌ |
 | m3u8 (custom) | ❌ | N/A | ❌ |
 | Chaturbate | ? | ❌ | ❌ |
-| Smashcast | ? | ❌ | ❌ |
+| Smashcast | ✅ | ❌ | ❌ |
 | Twitch | ✅ | ✅ | ``bot-only`` |
 | Twitch (VOD) | ✅ | ✅ | ``bot-only`` |
 | Ustream | ✅ | N/A | ❌ |
