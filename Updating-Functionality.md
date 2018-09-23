@@ -29,8 +29,8 @@ A list of things to remember when updating some functionalities.
 | Service | Auto-play | Chat | Embedding |
 | --- | --- | --- | --- |
 | AngelThump | ✅ | -- | ``bot`` |
-| Facebook | ? | ❌ | ❌ |
-| m3u8 (custom) | ❌ | -- | ❌ |
+| Facebook | ❌ | ❌ | ❌ |
+| m3u8 (custom) | ❌ | -- | -- |
 | Chaturbate | ✅ | ~ | ❌ |
 | Smashcast | ✅ | ❌ | ❌ |
 | Twitch | ✅ | ✅ | ``bot`` |
