@@ -31,7 +31,7 @@ A list of things to remember when updating some functionalities.
 | AngelThump | ✅ | -- | ``bot`` |
 | Facebook | ? | ❌ | ❌ |
 | m3u8 (custom) | ❌ | -- | ❌ |
-| Chaturbate | ? | ❌ | ❌ |
+| Chaturbate | ✅ | ~ | ❌ |
 | Smashcast | ✅ | ❌ | ❌ |
 | Twitch | ✅ | ✅ | ``bot`` |
 | Twitch (VOD) | ✅ | [fixme](https://github.com/MemeLabs/Rustla2/issues/93) | ``bot`` |
