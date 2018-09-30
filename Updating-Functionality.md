@@ -24,18 +24,24 @@ A list of things to remember when updating some functionalities.
 
 ---
 
-## Service Matrix
+## Streaming Services
 
-| Service | Auto-play | Chat | Embedding | Live-Detection | Viewer-Count
-| --- | --- | --- | --- | --- | --- |
-| AngelThump | ✅ | -- | ``bot`` | ✅ | ✅ |
-| Facebook | ❌ | ❌ | ``bot`` | ?? | ?? |
-| m3u8 (custom) | ❌ | -- | -- | ?? | -- |
-| Chaturbate | ✅ | ~ | ❌ | ?? | ?? |
-| Smashcast | ✅ | ❌ | ❌ | ?? | ?? |
-| Twitch | ✅ | ✅ | ``bot`` | ✅ | ✅ |
-| Twitch (VOD) | ✅ | [fixme](https://github.com/MemeLabs/Rustla2/issues/93) | ``bot`` | ?? | ✅ |
-| Ustream | ✅ | -- | ❌ | ?? | ?? |
-| Vaughn | ✅ | ✅ | ❌ | ?? | ?? |
-| YouTube | ✅ | [fixme](https://github.com/MemeLabs/Rustla2/issues/90) | ``bot`` | ?? | ?? |
-| YouTube (playlist) | ✅ | -- | ❌ | ?? | ?? |
+| Service | Auto-play | Chat | Embedding | Live-Detection | Viewer-Count | Comment
+| --- | --- | --- | --- | --- | --- | --- |
+| AngelThump | ✅ | -- | ``bot`` | ✅ | ✅ | -- |
+| Facebook | ❌ | ❌ | ``bot`` | ❌ | ❌ | -- |
+| m3u8 (custom) | ❌ | -- | -- | ?? | -- | -- |
+| Chaturbate | ✅ | ~<sup>1</sup> | ❌ | ?? | ?? | always hidden |
+| Smashcast | ✅ | ❌ | ❌ | ?? | ?? | -- |
+| Twitch | ✅ | ✅ | ``bot`` | ✅ | ✅ | -- |
+| Twitch (VOD) | ✅ | [fixme](https://github.com/MemeLabs/Rustla2/issues/93) | ``bot`` | ?? | ✅ | -- |
+| Ustream | ✅ | -- | ❌ | ?? | ?? | -- |
+| Vaughn | ✅ | ✅ | ❌ | ?? | ?? | -- |
+| YouTube | ✅ | [fixme](https://github.com/MemeLabs/Rustla2/issues/90) | ``bot`` | ?? | ?? | -- |
+| YouTube (playlist) | ✅ | -- | ❌ | ?? | ?? | -- |
+
+---
+
+- 1: video embed contains both.
+- `--`: not applicable.
+- `??`: unknown - fix me.
