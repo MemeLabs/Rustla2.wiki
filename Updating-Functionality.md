@@ -26,16 +26,16 @@ A list of things to remember when updating some functionalities.
 
 ## Service Matrix
 
-| Service | Auto-play | Chat | Embedding |
-| --- | --- | --- | --- |
-| AngelThump | ✅ | -- | ``bot`` |
-| Facebook | ❌ | ❌ | ``bot`` |
-| m3u8 (custom) | ❌ | -- | -- |
-| Chaturbate | ✅ | ~ | ❌ |
-| Smashcast | ✅ | ❌ | ❌ |
-| Twitch | ✅ | ✅ | ``bot`` |
-| Twitch (VOD) | ✅ | [fixme](https://github.com/MemeLabs/Rustla2/issues/93) | ``bot`` |
-| Ustream | ✅ | -- | ❌ |
-| Vaughn | ✅ | ✅ | ❌ |
-| YouTube | ✅ | [fixme](https://github.com/MemeLabs/Rustla2/issues/90) | ``bot`` |
-| YouTube (playlist) | ✅ | -- | ❌ |
+| Service | Auto-play | Chat | Embedding | Live-Detection | Viewer-Count
+| --- | --- | --- | --- | --- | --- |
+| AngelThump | ✅ | -- | ``bot`` | ✅ | ✅ |
+| Facebook | ❌ | ❌ | ``bot`` | ?? | ?? |
+| m3u8 (custom) | ❌ | -- | -- | ?? | -- |
+| Chaturbate | ✅ | ~ | ❌ | ?? | ?? |
+| Smashcast | ✅ | ❌ | ❌ | ?? | ?? |
+| Twitch | ✅ | ✅ | ``bot`` | ✅ | ✅ |
+| Twitch (VOD) | ✅ | [fixme](https://github.com/MemeLabs/Rustla2/issues/93) | ``bot`` | ?? | ✅ |
+| Ustream | ✅ | -- | ❌ | ?? | ?? |
+| Vaughn | ✅ | ✅ | ❌ | ?? | ?? |
+| YouTube | ✅ | [fixme](https://github.com/MemeLabs/Rustla2/issues/90) | ``bot`` | ?? | ?? |
+| YouTube (playlist) | ✅ | -- | ❌ | ?? | ?? |
