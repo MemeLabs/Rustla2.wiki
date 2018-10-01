@@ -35,7 +35,7 @@ A list of things to remember when updating some functionalities.
 | Smashcast | ✅ | ❌ | ❌ | ❌ | ❌ |
 | Twitch | ✅ | ✅ | ``bot`` | ✅ | ✅ |
 | Twitch (VOD) | ✅ | [fixme](https://github.com/MemeLabs/Rustla2/issues/93) | ``bot`` | ✅<sup>4</sup> | ✅ |
-| Ustream | ✅ | -- | ❌ | ❌ | ❌ |
+| Ustream | ✅ | ✅ | ❌ | ❌ | ❌ |
 | Vaughn | ✅ | ✅ | ❌ | ❌ | ❌ |
 | YouTube | ✅ | [fixme](https://github.com/MemeLabs/Rustla2/issues/90) | ``bot`` | ~<sup>6</sup> | ~<sup>6</sup> |
 | YouTube (playlist) | ✅ | -- | ❌ | ✅<sup>5</sup> | ❌ |
