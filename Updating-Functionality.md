@@ -37,7 +37,7 @@ A list of things to remember when updating some functionalities.
 | Twitch (VOD) | ✅ | [fixme](https://github.com/MemeLabs/Rustla2/issues/93) | ``bot`` | ✅<sup>4</sup> | ✅ |
 | Ustream | ✅ | -- | ❌ | ❌ | ❌ |
 | Vaughn | ✅ | ✅ | ❌ | ❌ | ❌ |
-| YouTube | ✅ | [fixme](https://github.com/MemeLabs/Rustla2/issues/90) | ``bot`` | ~<sup>6</sup> | ❌ |
+| YouTube | ✅ | [fixme](https://github.com/MemeLabs/Rustla2/issues/90) | ``bot`` | ~<sup>6</sup> | ~<sup>6</sup> |
 | YouTube (playlist) | ✅ | -- | ❌ | ✅<sup>5</sup> | ❌ |
 
 ---
@@ -47,5 +47,5 @@ A list of things to remember when updating some functionalities.
 - 3: offline streams hidden?
 - 4: always online.
 - 5: always offline.
-- 6: live-streams and normal videos are mixed... Always online?
+- 6: live-streams and normal videos are mixed... always online? Views of normal videos displayed.
 - `--`: not applicable.
