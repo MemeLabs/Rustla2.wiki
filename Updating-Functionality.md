@@ -30,8 +30,7 @@ A list of things to remember when updating some functionalities.
 | --- | --- | --- | --- | --- | --- |
 | AngelThump | ✅ | -- | ``bot`` | ✅ | ✅ |
 | Facebook | ❌ | ❌ | ``bot`` | ❌ | ❌ |
-| m3u8 (custom) | ❌ | -- | -- | ✅<sup>3</sup> | -- |
-| Chaturbate | ✅ | ~<sup>1</sup> | ❌ | ~<sup>2</sup> | ❌ |
+| m3u8 (custom) | ❌ | -- | -- | ✅<sup>1</sup> | -- |
 | Smashcast | ✅ | ❌ | ❌ | ❌ | ❌ |
 | Twitch | ✅ | ✅ | ``bot`` | ✅ | ✅ |
 | Twitch (VOD) | ✅ | [fixme](https://github.com/MemeLabs/Rustla2/issues/93) | ``bot`` | `VOD` | ✅ |
@@ -39,13 +38,11 @@ A list of things to remember when updating some functionalities.
 | Vaughn | ✅ | ✅ | ❌ | ❌ | ❌ |
 | YouTube | ✅ | -- | ``bot`` | `VOD` | ✅ |
 | YouTube Live | ✅ | [fixme](https://github.com/MemeLabs/Rustla2/issues/90) | ``bot`` | ✅ | ✅ |
-| YouTube (playlist) | ✅ | -- | ❌ | `VOD`<sup>4</sup> | ❌ |
+| YouTube (playlist) | ✅ | -- | ❌ | `VOD`<sup>2</sup> | ❌ |
 
 ---
 
-- 1: video embed contains both.
-- 2: always hidden.
-- 3: offline streams hidden?
-- 4: always offline.
+- 1: offline streams hidden?
+- 2: always offline.
 - `--`: not applicable.
 - `VOD`: no sense of online vs. offline - always shown as online.
