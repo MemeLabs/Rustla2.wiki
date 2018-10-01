@@ -32,7 +32,7 @@ A list of things to remember when updating some functionalities.
 | Facebook | ❌ | ❌ | ``bot`` | ❌ | ❌ |
 | m3u8 (custom) | ❌ | -- | -- | ✅<sup>3</sup> | -- |
 | Chaturbate | ✅ | ~<sup>1</sup> | ❌ | ~<sup>2</sup> | ❌ |
-| Smashcast | ✅ | ❌ | ❌ | ?? | ?? |
+| Smashcast | ✅ | ❌ | ❌ | ❌ | ❌ |
 | Twitch | ✅ | ✅ | ``bot`` | ✅ | ✅ |
 | Twitch (VOD) | ✅ | [fixme](https://github.com/MemeLabs/Rustla2/issues/93) | ``bot`` | ✅<sup>4</sup> | ✅ |
 | Ustream | ✅ | -- | ❌ | ?? | ?? |
