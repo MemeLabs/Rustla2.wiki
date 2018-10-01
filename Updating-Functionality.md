@@ -26,22 +26,25 @@ A list of things to remember when updating some functionalities.
 
 ## Streaming Services
 
-| Service | Auto-play | Chat | Embedding | Live-Detection | Viewer-Count | Comment
-| --- | --- | --- | --- | --- | --- | --- |
-| AngelThump | ✅ | -- | ``bot`` | ✅ | ✅ | -- |
-| Facebook | ❌ | ❌ | ``bot`` | ❌ | ❌ | -- |
-| m3u8 (custom) | ❌ | -- | -- | ?? | -- | -- |
-| Chaturbate | ✅ | ~<sup>1</sup> | ❌ | ?? | ?? | always hidden |
-| Smashcast | ✅ | ❌ | ❌ | ?? | ?? | -- |
-| Twitch | ✅ | ✅ | ``bot`` | ✅ | ✅ | -- |
-| Twitch (VOD) | ✅ | [fixme](https://github.com/MemeLabs/Rustla2/issues/93) | ``bot`` | ?? | ✅ | -- |
-| Ustream | ✅ | -- | ❌ | ?? | ?? | -- |
-| Vaughn | ✅ | ✅ | ❌ | ?? | ?? | -- |
-| YouTube | ✅ | [fixme](https://github.com/MemeLabs/Rustla2/issues/90) | ``bot`` | ?? | ?? | -- |
-| YouTube (playlist) | ✅ | -- | ❌ | ?? | ?? | -- |
+| Service | Auto-play | Chat | Embed | Online? | Viewers |
+| --- | --- | --- | --- | --- | --- |
+| AngelThump | ✅ | -- | ``bot`` | ✅ | ✅ |
+| Facebook | ❌ | ❌ | ``bot`` | ❌ | ❌ |
+| m3u8 (custom) | ❌ | -- | -- | ✅<sup>3</sup> | -- |
+| Chaturbate | ✅ | ~<sup>1</sup> | ❌ | ~<sup>2</sup> | ❌ |
+| Smashcast | ✅ | ❌ | ❌ | ?? | ?? |
+| Twitch | ✅ | ✅ | ``bot`` | ✅ | ✅ |
+| Twitch (VOD) | ✅ | [fixme](https://github.com/MemeLabs/Rustla2/issues/93) | ``bot`` | ✅<sup>4</sup> | ✅ |
+| Ustream | ✅ | -- | ❌ | ?? | ?? |
+| Vaughn | ✅ | ✅ | ❌ | ?? | ?? |
+| YouTube | ✅ | [fixme](https://github.com/MemeLabs/Rustla2/issues/90) | ``bot`` | ?? | ?? |
+| YouTube (playlist) | ✅ | -- | ❌ | ?? | ?? |
 
 ---
 
 - 1: video embed contains both.
+- 2: always hidden.
+- 3: offline streams hidden?
+- 4: always online.
 - `--`: not applicable.
 - `??`: unknown - fix me.
