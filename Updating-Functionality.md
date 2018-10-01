@@ -34,18 +34,18 @@ A list of things to remember when updating some functionalities.
 | Chaturbate | ✅ | ~<sup>1</sup> | ❌ | ~<sup>2</sup> | ❌ |
 | Smashcast | ✅ | ❌ | ❌ | ❌ | ❌ |
 | Twitch | ✅ | ✅ | ``bot`` | ✅ | ✅ |
-| Twitch (VOD) | ✅ | [fixme](https://github.com/MemeLabs/Rustla2/issues/93) | ``bot`` | ✅<sup>4</sup> | ✅ |
+| Twitch (VOD) | ✅ | [fixme](https://github.com/MemeLabs/Rustla2/issues/93) | ``bot`` | `VOD` | ✅ |
 | Ustream | ✅ | ✅ | ❌ | ❌ | ❌ |
 | Vaughn | ✅ | ✅ | ❌ | ❌ | ❌ |
-| YouTube | ✅ | [fixme](https://github.com/MemeLabs/Rustla2/issues/90) | ``bot`` | ~<sup>6</sup> | ~<sup>6</sup> |
-| YouTube (playlist) | ✅ | -- | ❌ | ✅<sup>5</sup> | ❌ |
+| YouTube | ✅ | -- | ``bot`` | `VOD` | ✅ |
+| YouTube Live | ✅ | [fixme](https://github.com/MemeLabs/Rustla2/issues/90) | ``bot`` | ✅ | ✅ |
+| YouTube (playlist) | ✅ | -- | ❌ | `VOD`<sup>4</sup> | ❌ |
 
 ---
 
 - 1: video embed contains both.
 - 2: always hidden.
 - 3: offline streams hidden?
-- 4: always online.
-- 5: always offline.
-- 6: live-streams and normal videos are mixed... always online? Views of normal videos displayed.
+- 4: always offline.
 - `--`: not applicable.
+- `VOD`: no sense of online vs. offline - always shown as online.
