@@ -19,7 +19,8 @@ A list of things to remember when updating some functionalities.
   - come up with a regex to extract relevant ids/names for this service:
     1. add it to modbot [here](https://github.com/MemeLabs/modbot/blob/1a1e72a5ed462513a41fd9c44ed0ec44d14491e7/commands.go#L356)
     2. (add it to the frontend [TODO](https://github.com/MemeLabs/Rustla2/issues/67))
-  - for custom players: check if [CSP](https://github.com/MemeLabs/Rustla2/blob/master/config/nginx.txt) has to be adjusted  
+  - for custom players: check if [CSP](https://github.com/MemeLabs/Rustla2/blob/master/config/nginx.txt) has to be adjusted
+  - TODO: come up with steps to implement online-detection and viewer-counter
   - Update the List below.
 
 ---
