@@ -6,8 +6,8 @@ A list of things to remember when updating some functionalities.
 
 new emotes should ideally:
  - have relatively well-defined purposes that aren't very narrow (when would you use the emote?).
- - be easily understood by anyone (if you see it, do you know what the user wants to say with it?)
- - not be a duplicate (in terms of purpose) of another emote.
+ - be easily understood by most (do you know what the user wants to say by using it?).
+ - not be a duplicate of another emote (in terms of purpose).
  - bonus: already be popular, and have a well-known name that can be reused.
 
 #### technial
