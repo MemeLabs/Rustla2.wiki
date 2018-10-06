@@ -2,6 +2,16 @@ A list of things to remember when updating some functionalities.
 
 ### Emotes
 
+#### social
+
+new emotes should ideally:
+ - have relatively well-defined purposes that aren't very narrow (when would you use the emote?).
+ - be easily understood by anyone (if you see it, do you know what the user wants to say with it?)
+ - not be a duplicate (in terms of purpose) of another emote.
+ - bonus: already be popular, and have a well-known name that can be reused.
+
+#### technial
+
 - in [chat-gui](https://github.com/MemeLabs/chat-gui/)
   1. make sure height is (max.) 32 pixel, and preferably width, too.
   2. add emote in fitting place [here](https://github.com/MemeLabs/chat-gui/tree/master/assets/emotes/)
