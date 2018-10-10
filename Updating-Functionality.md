@@ -48,7 +48,7 @@ new emotes should ideally:
 | Ustream | ✅ | ✅ | ❌ | ❌ | ❌ |
 | Vaughn | ✅ | ✅ | ❌ | ❌ | ❌ |
 | YouTube | ✅ | -- | ``bot`` | `VOD` | ✅ |
-| YouTube Live | ✅ | [fixme](https://github.com/MemeLabs/Rustla2/issues/90) | ``bot`` | ✅ | ✅ |
+| YouTube Live | ✅ | ✅ | ``bot`` | ✅ | ✅ |
 | YouTube (playlist) | ✅ | -- | ❌ | `VOD`<sup>2</sup> | ❌ |
 
 ---
