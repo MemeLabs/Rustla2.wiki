@@ -10,7 +10,7 @@ new emotes should ideally:
  - not be a duplicate of another emote (in terms of purpose).
  - bonus: already be popular, and have a well-known name that can be reused.
 
-#### technial
+#### technical
 
 - in [chat-gui](https://github.com/MemeLabs/chat-gui/)
   1. make sure height is (max.) 32 pixel, and preferably width, too.
