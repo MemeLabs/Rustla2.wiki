@@ -42,10 +42,11 @@ new emotes should ideally:
 | AngelThump | ✅ | -- | ``bot`` | ✅ | ✅ |
 | Facebook | ❌ | ❌ | ``bot`` | ❌ | ❌ |
 | m3u8 (custom) | ✅ | -- | -- | ✅<sup>1</sup> | -- |
+| Mixer | `??` | ❌ | ❌ | ❌ | ❌ |
 | Smashcast | ✅ | ❌ | ❌ | ❌ | ❌ |
 | Twitch | ✅ | ✅ | ``bot`` | ✅ | ✅ |
 | Twitch (VOD) | ✅ | [fixme](https://github.com/MemeLabs/Rustla2/issues/93) | ``bot`` | `VOD` | ✅ |
-| Ustream | ✅ | ✅ | ❌ | ❌ | ❌ |
+| Ustream | ✅ | ❌ | ❌ | ❌ | ❌ |
 | Vaughn | ✅ | ✅ | ❌ | ❌ | ❌ |
 | YouTube | ✅ | -- | ``bot`` | `VOD` | ✅ |
 | YouTube Live | ✅ | ✅ | ``bot`` | ✅ | ✅ |
