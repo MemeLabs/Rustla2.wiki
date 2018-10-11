@@ -42,7 +42,7 @@ new emotes should ideally:
 | --- | --- | --- | --- | --- | --- |
 | AngelThump | ✅ | -- | ``bot`` | ✅ | ✅ |
 | Facebook | ❌ | ❌ | ``bot`` | ❌ | ❌ |
-| m3u8 (custom) | ✅ | -- | -- | ✅<sup>1</sup> | -- |
+| m3u8 (custom) | ❌ | -- | -- | ✅<sup>1</sup> | -- |
 | Mixer | ✅ | ❌ | ❌ | [fixme](https://github.com/MemeLabs/Rustla2/issues/104) | ❌ |
 | Smashcast | ✅ | ❌ | ❌ | ❌ | ❌ |
 | Twitch | ✅ | ✅ | ``bot`` | ✅ | ✅ |
