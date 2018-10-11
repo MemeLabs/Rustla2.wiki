@@ -25,6 +25,7 @@ new emotes should ideally:
 
   - find out how to embed the stream with autoplay enabled.
   - follow by example: https://github.com/MemeLabs/Rustla2/pull/82/files
+  - find out how to get current thumbnails of any given stream.
   - if the service has a custom chat, probably add it [here](https://github.com/MemeLabs/Rustla2/tree/master/src/util/supported-chats.js).
   - come up with a regex to extract relevant ids/names for this service:
     1. add it to modbot [here](https://github.com/MemeLabs/modbot/blob/1a1e72a5ed462513a41fd9c44ed0ec44d14491e7/commands.go#L356)
