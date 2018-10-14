@@ -1,1 +1,1 @@
-Moved to Discord.
+Moved to Discord. See bottom of website for invite.
