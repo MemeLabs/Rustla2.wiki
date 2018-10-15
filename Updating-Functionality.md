@@ -31,27 +31,27 @@ new emotes should ideally:
     1. add it to modbot [here](https://github.com/MemeLabs/modbot/blob/1a1e72a5ed462513a41fd9c44ed0ec44d14491e7/commands.go#L356)
     2. (add it to the frontend [TODO](https://github.com/MemeLabs/Rustla2/issues/67))
   - for custom players: check if [CSP](https://github.com/MemeLabs/Rustla2/blob/master/config/nginx.txt) has to be adjusted
-  - implement online-detection and viewer-counter (optional)
+  - implement online-detection, viewer-counter, and thumbnails (optional)
   - Update the List below.
 
 ---
 
 ## Streaming Services
 
-| Service | Auto-play | Chat | Embed | Online? | Viewers |
-| --- | --- | --- | --- | --- | --- |
-| AngelThump | ✅ | -- | ``bot`` | ✅ | ✅ |
-| Facebook | ❌ | ❌ | ``bot`` | ❌ | ❌ |
-| m3u8 (custom) | ❌ | -- | -- | ✅<sup>1</sup> | -- |
-| Mixer | ✅ | ❌ | ``bot`` | ✅ | ✅ |
-| Smashcast | ✅ | ❌ | ❌ | ❌ | ❌ |
-| Twitch | ✅ | ✅ | ``bot`` | ✅ | ✅ |
-| Twitch (VOD) | ✅ | [fixme](https://github.com/MemeLabs/Rustla2/issues/93) | ``bot`` | `VOD` | ✅ |
-| Ustream | ✅ | ❌ | ❌ | ❌ | ❌ |
-| Vaughn | ✅ | ✅ | ❌ | ❌ | ❌ |
-| YouTube | ✅ | -- | ``bot`` | `VOD` | ✅ |
-| YouTube Live | ✅ | ✅ | ``bot`` | ✅ | ✅ |
-| YouTube (playlist) | ✅ | -- | ❌ | `VOD`<sup>2</sup> | ❌ |
+| Service | Auto-play | Chat | Embed | Online? | Viewers | Thumbnail |
+| --- | --- | --- | --- | --- | --- | --- |
+| AngelThump | ✅ | -- | ``bot`` | ✅ | ✅ | ✅ |
+| Facebook | ❌ | ❌ | ``bot`` | ❌ | ❌ | `??` |
+| m3u8 (custom) | ❌ | -- | -- | ✅<sup>1</sup> | -- | -- |
+| Mixer | ✅ | ❌ | ``bot`` | ✅ | ✅ | `??` |
+| Smashcast | ✅ | ❌ | ❌ | ❌ | ❌ | `??` |
+| Twitch | ✅ | ✅ | ``bot`` | ✅ | ✅ | ✅ |
+| Twitch (VOD) | ✅ | [fixme](https://github.com/MemeLabs/Rustla2/issues/93) | ``bot`` | `VOD` | ✅ | `??` |
+| Ustream | ✅ | ❌ | ❌ | ❌ | ❌ | `??` |
+| Vaughn | ✅ | ✅ | ❌ | ❌ | ❌ | `??` |
+| YouTube | ✅ | -- | ``bot`` | `VOD` | ✅ | ✅ |
+| YouTube Live | ✅ | ✅ | ``bot`` | ✅ | ✅ | ✅ |
+| YouTube (playlist) | ✅ | -- | ❌ | `VOD`<sup>2</sup> | ❌ | ❌ |
 
 ---
 
