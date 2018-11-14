@@ -4,7 +4,7 @@
 [ "ERR", error_message ]
 ```
 
-Informs the client that an error occurred whilst processing the client's last message.
+Indicates that an error occurred whilst processing the client's last message.
 
 ```js
 [ "AFK_SET", is_afk ]
