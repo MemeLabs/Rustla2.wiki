@@ -1,3 +1,5 @@
+Note that `stream_id` here refers to the primary key of the stream in [the `streams` database table](https://github.com/MemeLabs/Rustla2/wiki/Database#streams).
+
 ## Server → Client
 
 ```js
