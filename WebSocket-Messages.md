@@ -33,7 +33,7 @@ Informs the client that their current stream is banned.
 ```
 
 ```js
-[ "STREAMs_SET", /* TODO */ ]
+[ "STREAMS_SET", /* TODO */ ]
 ```
 
 ## Client → Server
