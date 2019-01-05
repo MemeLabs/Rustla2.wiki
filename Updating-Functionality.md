@@ -10,6 +10,8 @@ new emotes should ideally:
  - not be a duplicate of another emote (in terms of purpose).
  - bonus: already be popular, and have a well-known name that can be reused.
 
+This page contains some good general considerations: https://www.unicode.org/emoji/proposals.html
+
 #### technical
 
 - in [chat-gui](https://github.com/MemeLabs/chat-gui/)
