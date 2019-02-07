@@ -17,7 +17,7 @@ This page contains some good general considerations: https://www.unicode.org/emo
 - in [chat-gui](https://github.com/MemeLabs/chat-gui/)
   1. make sure height is (max.) 32 pixel, and preferably width, too.
   2. add emote in fitting place [here](https://github.com/MemeLabs/chat-gui/tree/master/assets/emotes/)
-  3. animated emotes only: should be in sprite-format (not gif), and fitting css animations have to be added e.g. [here](https://github.com/MemeLabs/chat-gui/blob/master/assets/chat/css/bbdgg.scss).
+  3. animated emotes only: should be in sprite-format (not gif), and fitting css animations have to be added e.g. [here](https://github.com/MemeLabs/chat-gui/blob/master/assets/anim.scss).
   4. Finally, add the emote-name (name of the file minus extension) [here](https://github.com/MemeLabs/chat-gui/blob/master/assets/emotes.json), and rebuild.
 
 - in [Rustla2](https://github.com/MemeLabs/Rustla2/api)
