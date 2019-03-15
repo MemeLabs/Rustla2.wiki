@@ -44,7 +44,7 @@ This page contains some good general considerations: https://www.unicode.org/emo
 | --- | --- | --- | --- | --- | --- | --- |
 | AngelThump | ✅ | -- | ``bot`` | ✅ | ✅ | ✅ |
 | Facebook | ❌ | ❌ | ``bot`` | ❌ | ❌ | `??` |
-| m3u8 (custom) | ❌ | -- | -- | ✅<sup>1</sup> | -- | -- |
+| m3u8 (custom) | ✅ | -- | -- | ✅<sup>1</sup> | -- | -- |
 | Mixer | ✅ | ✅ | ``bot`` | ✅ | ✅ | ✅ |
 | Smashcast | ✅ | ❌ | ❌ | ❌ | ❌ | `??` |
 | Twitch | ✅ | ✅ | ``bot`` | ✅ | ✅ | ✅ |
