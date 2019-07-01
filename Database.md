@@ -74,6 +74,18 @@ CREATE TABLE IF NOT EXISTS `streams` (
   -- Used for the user's canonical stream URL: <strims.gg/username>
   `path` VARCHAR(255) REFERENCES `users` (`stream_path`) ON DELETE SET NULL ON UPDATE CASCADE,
 
+  -- Used by an admin to hide a stream from the front page
+  `hidden` TINYINT(1) DEFAULT 0,
+
+  -- Used by an admin to set a stream as afk
+  `afk` TINYINT(1) DEFAULT 0,
+
+  -- Used by an admin to promote a stream on the front page
+  `promoted` TINYINT(1) DEFAULT 0,
+
+  -- Title returned by the streaming service
+  `title` VARCHAR(255) NOT NULL,
+
   -- Thumbnail image URL provided by the streaming service
   `thumbnail` VARCHAR(255),
 
@@ -90,6 +102,6 @@ CREATE TABLE IF NOT EXISTS `streams` (
   `updated_at` DATETIME NOT NULL,
 
   UNIQUE (`id`),
-  UNIQUE (`channel`, `service`)
+  UNIQUE (`channel`, `service`, `path`)
 );
 ```
