@@ -1,0 +1,62 @@
+# Getting started
+## Requirements
+- [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+- [Docker](https://docs.docker.com/get-docker/) <sup>`Rustla2`</sup>
+- [Node and NPM](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm) <sup>`Rustla2`, `chat-gui`</sup>
+- [Go](https://golang.org/doc/install) <sup>`chat`, `modbot`, `tsgg`</sup>
+
+## Setup
+
+### `Rustla2`
+```
+git clone https://github.com/MemeLabs/Rustla2.git
+cd Rustla2/
+cp .env.example .env
+# if on macos, read this block https://github.com/MemeLabs/Rustla2#setup 
+sed -i "s/JWT_SECRET=/JWT_SECRET=$(head -c 22 /dev/urandom | base64 | tr -dc A-Za-z0-9)/" .env
+```
+#### For UI development only:
+
+Update `API_WS` in the `.env` config with the production WebSocket API URL.
+
+```
+API_WS=wss://strims.gg/ws
+```
+Install the dependencies and start the webpack dev server
+
+```bash
+$ npm ci
+$ npm run dev-server
+```
+
+You can access the dev server from your browser at `http://localhost:3000`.
+
+#### For server development:
+Follow [these steps](https://github.com/MemeLabs/Rustla2#creating-twitch-client) to set up a Twitch API client, ensuring to update the `.env` config. In the `.env` config file, comment out `SSL_CERT_PATH` and `SSL_KEY_PATH` and change `PORT` to `3001`
+```
+pushd api/; git submodule update --init; popd
+# should be standing in the root of the project
+docker run \
+  --name strims-api-dev \
+  -v $(pwd):/Rustla2:rw \
+  --net host \
+  -it \
+  --entrypoint /bin/bash \
+  --workdir /Rustla2 \
+  docker.pkg.github.com/memelabs/rustla2/rustla2-api:thirdPartyBase
+
+# once inside container
+cd /Rustla2/api
+cmake . 
+# to build and run the server
+make -j $(nproc --all)
+./rustla2_api --alsologtostderr
+# to run tests
+make test
+
+```
+After first run, the Sqlite DB will be created, then follow [these steps](https://github.com/MemeLabs/Rustla2/tree/master/api#manual-account-setup) for creating a new user.
+### `chat`
+### `chat-gui`
+### `modbot`
+### `tsgg`
