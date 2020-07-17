@@ -53,10 +53,37 @@ make -j $(nproc --all)
 ./rustla2_api --alsologtostderr
 # to run tests
 make test
-
 ```
 After first run, the Sqlite DB will be created, then follow [these steps](https://github.com/MemeLabs/Rustla2/tree/master/api#manual-account-setup) for creating a new user.
-### `chat`
 ### `chat-gui`
+
+#### For a live chat (connected to a chat server)
+```
+git clone https://github.com/MemeLabs/chat-gui.git
+cd chat-gui/
+cp .env.example .env
+```
+The `.env` config file should look like this (depending on setup)
+```
+API_URI=http://localhost:8282
+LOGIN_URI=http://localhost:3001/login
+WEBSOCKET_URI=ws://localhost:8282/ws
+WEBPACK_DEVSERVER_HOST=0.0.0.0
+WEBPACK_DEVSERVER_HTTPS=false
+```
+Building and running is done like this:
+```
+# For development
+npm run build
+
+# Start webpack server at http://localhost:8282/
+npm run start
+```
+#### For a mock chat with fake messages
+https://github.com/MemeLabs/chat-gui/tree/master/assets/dev
+
+#### For browser-only emote testing
+https://poubelle.xyz/emotemaker
+### `chat`
 ### `modbot`
 ### `tsgg`
