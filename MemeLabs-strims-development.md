@@ -55,11 +55,11 @@ docker run \
   -it \
   --entrypoint /bin/bash \
   docker.pkg.github.com/memelabs/rustla2/rustla2-api:thirdPartyBase
-
-# once inside container
-cd /Rustla2/api
 ```
 ```bash
+# inside the container
+cd api
+
 # to build and run the server
 cmake . && make -j $(nproc --all)
 ./rustla2_api --alsologtostderr
