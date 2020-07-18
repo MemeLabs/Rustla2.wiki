@@ -49,8 +49,11 @@ pushd api/; git submodule update --init; popd
 # this will create a development container, allowing for easy building
 docker run \
   --name strims-api-dev \
-  -v $(pwd):/Rustla2:rw --net host -it \
-  --entrypoint /bin/bash --workdir /Rustla2 \
+  -v $(pwd):/Rustla2:rw \
+  --workdir /Rustla2 \
+  --net host \
+  -it \
+  --entrypoint /bin/bash \
   docker.pkg.github.com/memelabs/rustla2/rustla2-api:thirdPartyBase
 
 # once inside container
