@@ -1,5 +1,5 @@
 # Getting started
-Setting up development environments for MemeLabs projects
+Setting up development environments for MemeLabs' projects
 ## Requirements
 - [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 - [Docker](https://docs.docker.com/get-docker/) <sup>`Rustla2`</sup>
