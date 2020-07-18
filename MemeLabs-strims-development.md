@@ -1,13 +1,22 @@
 # Getting started
+Setting up development environments for MemeLabs projects
 ## Requirements
 - [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 - [Docker](https://docs.docker.com/get-docker/) <sup>`Rustla2`</sup>
 - [Node and NPM](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm) <sup>`Rustla2`, `chat-gui`</sup>
 - [Go](https://golang.org/doc/install) <sup>`chat`, `modbot`, `tsgg`</sup>
+- [Android Studio](https://developer.android.com/studio/install) <sup>`android`</sup>
 
 ## Setup
+### Projects
+- [Rustla2](#rustla2)
+- [chat-gui](#chat-gui)
+- [chat](#chat)
+- [modbot](#modbot)
+- [android](#android)
 
 ### `Rustla2`
+https://github.com/MemeLabs/Rustla2
 ```
 git clone https://github.com/MemeLabs/Rustla2.git
 cd Rustla2/
@@ -25,8 +34,8 @@ API_WS=wss://strims.gg/ws
 Install the dependencies and start the webpack dev server
 
 ```bash
-$ npm ci
-$ npm run dev-server
+npm ci
+npm run dev-server
 ```
 
 You can access the dev server from your browser at `http://localhost:3000`.
@@ -35,28 +44,28 @@ You can access the dev server from your browser at `http://localhost:3000`.
 Follow [these steps](https://github.com/MemeLabs/Rustla2#creating-twitch-client) to set up a Twitch API client, ensuring to update the `.env` config. In the `.env` config file, comment out `SSL_CERT_PATH` and `SSL_KEY_PATH` and change `PORT` to `3001`
 ```
 pushd api/; git submodule update --init; popd
+
 # should be standing in the root of the project
+# this will create a development container, allowing for easy building
 docker run \
   --name strims-api-dev \
-  -v $(pwd):/Rustla2:rw \
-  --net host \
-  -it \
-  --entrypoint /bin/bash \
-  --workdir /Rustla2 \
+  -v $(pwd):/Rustla2:rw --net host -it \
+  --entrypoint /bin/bash --workdir /Rustla2 \
   docker.pkg.github.com/memelabs/rustla2/rustla2-api:thirdPartyBase
 
 # once inside container
 cd /Rustla2/api
-cmake . 
+
 # to build and run the server
-make -j $(nproc --all)
+cmake . && make -j $(nproc --all)
 ./rustla2_api --alsologtostderr
+
 # to run tests
-make test
+cmake . && make test
 ```
 After first run, the Sqlite DB will be created, then follow [these steps](https://github.com/MemeLabs/Rustla2/tree/master/api#manual-account-setup) for creating a new user.
 ### `chat-gui`
-
+https://github.com/MemeLabs/chat-gui
 #### For a live chat (connected to a chat server)
 ```
 git clone https://github.com/MemeLabs/chat-gui.git
@@ -84,6 +93,38 @@ https://github.com/MemeLabs/chat-gui/tree/master/assets/dev
 
 #### For browser-only emote testing
 https://poubelle.xyz/emotemaker
+
 ### `chat`
+https://github.com/MemeLabs/chat
+```
+https://github.com/MemeLabs/chat.git
+cd chat/
+```
+Create a `settings.cfg` with the following contents (changing the values `jwtsecret` to the generated one):
+```
+[default]
+listenaddress = :9998
+maxthrottletime = 300000000000
+dbfile = chatbackend.sqlite
+jwtcookiename = jwt
+jwtsecret = {your jwt secret}
+apiuserid = 11111111-1111-1111-1111-111111111111
+messagecachesize = 250
+usernameapi = http://localhost:3001/api/username/
+viewerstateapi = http://localhost:3001/api/admin/viewer-states
+debug = true
+maxprocesses = 0
+chatdelay = 300000000
+```
+```
+# run the server 
+go run .
+# execute unit tests
+go test .
+```
 ### `modbot`
+https://github.com/MemeLabs/modbot
 ### `tsgg`
+https://github.com/MemeLabs/tsgg
+### `android`
+https://github.com/MemeLabs/strims-android
