@@ -42,7 +42,7 @@ You can access the dev server from your browser at `http://localhost:3000`.
 
 #### For server development:
 Follow [these steps](https://github.com/MemeLabs/Rustla2#creating-twitch-client) to set up a Twitch API client, ensuring to update the `.env` config. In the `.env` config file, comment out `SSL_CERT_PATH` and `SSL_KEY_PATH` and change `PORT` to `3001`
-```
+```bash
 pushd api/; git submodule update --init; popd
 
 # should be standing in the root of the project
@@ -58,11 +58,13 @@ docker run \
 
 # once inside container
 cd /Rustla2/api
-
+```
+```bash
 # to build and run the server
 cmake . && make -j $(nproc --all)
 ./rustla2_api --alsologtostderr
-
+```
+```bash
 # to run tests
 cmake . && make test
 ```
@@ -70,7 +72,7 @@ After first run, the Sqlite DB will be created, then follow [these steps](https:
 ### `chat-gui`
 https://github.com/MemeLabs/chat-gui
 #### For a live chat (connected to a chat server)
-```
+```bash
 git clone https://github.com/MemeLabs/chat-gui.git
 cd chat-gui/
 cp .env.example .env
@@ -84,7 +86,7 @@ WEBPACK_DEVSERVER_HOST=0.0.0.0
 WEBPACK_DEVSERVER_HTTPS=false
 ```
 Building and running is done like this:
-```
+```bash
 # For development
 npm run build
 
@@ -119,7 +121,7 @@ debug = true
 maxprocesses = 0
 chatdelay = 300000000
 ```
-```
+```bash
 # run the server 
 go run .
 # execute unit tests
