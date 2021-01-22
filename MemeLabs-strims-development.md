@@ -1,5 +1,11 @@
 # Getting started
 Setting up development environments for MemeLabs' projects
+
+### Helpful links
+https://guides.github.com/introduction/flow/
+https://cli.github.com/
+https://gobyexample.com/
+
 ## Requirements
 - [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 - [Docker](https://docs.docker.com/get-docker/) <sup>`Rustla2`</sup>
@@ -135,7 +141,6 @@ git clone https://github.com/memelabs/modbot.git
 cd modbot/
 
 go build .
-
 go run .
 ```
 
