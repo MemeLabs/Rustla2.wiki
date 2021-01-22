@@ -129,6 +129,16 @@ go test .
 ```
 ### `modbot`
 https://github.com/MemeLabs/modbot
+
+```bash
+git clone https://github.com/memelabs/modbot.git
+cd modbot/
+
+go build .
+
+go run .
+```
+
 ### `tsgg`
 https://github.com/MemeLabs/tsgg
 ### `android`
